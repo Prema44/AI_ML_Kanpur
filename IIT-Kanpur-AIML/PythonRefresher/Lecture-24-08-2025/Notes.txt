@@ -1,0 +1,15 @@
+List copy, =, deepcopy
+tuple
+set 
+Global vs local variable
+Time complexity of each data structure...i.e adding,searching element in a list,set,etc
+Bulitin functions for a object eg dir(object) and __main__ all these things
+lambda,filter,map,reduce
+recursive function
+decorator
+method chaining
+OOPS and multithreading
+class and type
+pandas
+utf-8 encoding
+

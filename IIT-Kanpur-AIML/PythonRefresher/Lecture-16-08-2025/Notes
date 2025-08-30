@@ -1,0 +1,30 @@
+High level programming language: Simple eg python, java
+Low Level programming language: Complex, eg Assembly language used in micro processors and controllers
+
+anything done on scientific calculator: NumPy
+anything done on excel sheet can be done: pandas
+anything for visualization, matplotlib, pychart,pycharm,scikit
+
+Interpreted language: reading and executing line by line code
+
+Data Type: to tell python what data kind it is eg int, float
+Data Structure: how this data is stored in machine to allow its effecient use
+
+AI SuperSet 
+ML Subset
+DeepLearning
+
+pandas = panel for data analysis
+
+
+
+
+
+Topics of curiosity:
+
+transformers
+natural language processing
+tokens
+postional encoding 
+numerical value of tokens
+functional prograaming vs object-oriented programming and its principles
